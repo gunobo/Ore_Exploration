@@ -1,0 +1,16 @@
+name: OreExploration
+version: 1.1
+main:  oreexploration.OreExploration
+api-version: '1.21'
+description: '광맥을 탐지하여 주변 광물에 발광 효과를 부여하는 플러그인'
+
+commands:
+  Ore_exploration:
+    description: "광맥탐지 인챈트북을 획득합니다."
+    usage: "/Ore_exploration"
+    permission: oreexploration.admin
+
+permissions:
+  oreexploration.admin:
+    description: "광맥탐지 관리자 권한"
+    default: op
